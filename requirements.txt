@@ -1,0 +1,17 @@
+torch
+torchvision
+torchaudio
+
+numpy
+pandas
+
+opencv-python
+pillow
+
+matplotlib
+seaborn
+plotly
+
+scikit-learn
+
+streamlit

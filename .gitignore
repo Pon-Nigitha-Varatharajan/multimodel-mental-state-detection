@@ -1,0 +1,75 @@
+# -------------------------
+# 🐍 Python
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# -------------------------
+# 🧪 Virtual Environment
+# -------------------------
+venv/
+env/
+.venv/
+
+# -------------------------
+# 📦 Model Files
+# -------------------------
+*.pth
+*.pt
+models/
+
+# -------------------------
+# 📊 Dataset (IGNORE HEAVY FILES)
+# -------------------------
+dataset/videos/
+dataset/audio/
+dataset/frames/
+videos/
+frames/
+
+# Optional: ignore all media files anywhere
+*.mp4
+*.wav
+*.jpg
+*.png
+
+# Keep CSV files (important)
+!dataset/*.csv
+
+# -------------------------
+# 🧠 Cache / Temp
+# -------------------------
+.cache/
+*.log
+tmp/
+temp/
+
+# -------------------------
+# 🖥️ OS Files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# 🧰 IDE
+# -------------------------
+.vscode/
+.idea/
+
+# -------------------------
+# 📈 Streamlit
+# -------------------------
+.streamlit/
+
+# -------------------------
+# 🔐 Secrets
+# -------------------------
+.env
+
+# -------------------------
+# 📁 Misc
+# -------------------------
+*.zip
+*.tar.gz
